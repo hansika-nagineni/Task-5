@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Shop — Capstone Demo</title>
+
+  <!-- Critical CSS (small) -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Mobile-first meta for responsiveness -->
+  <meta name="description" content="Mini e-commerce demo with performance and cross-browser features." />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Mini Shop</h1>
+    <div class="cart-toggle" id="cartToggle" aria-live="polite">Cart (<span id="cartCount">0</span>)</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Build, Optimize, Ship</h2>
+      <p>Final Project Capstone — responsive, fast, and cross-browser friendly.</p>
+    </section>
+
+    <section aria-labelledby="productsTitle">
+      <h3 id="productsTitle">Products</h3>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+      <h4>Your Cart</h4>
+      <ul id="cartList"></ul>
+      <div class="cart-footer">
+        <div>Total: ₹<span id="cartTotal">0</span></div>
+        <button id="checkoutBtn">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <small>© Mini Shop — Demo</small>
+  </footer>
+
+  <!-- Minimal inline product data fallback for quick demo -->
+  <script id="productsData" type="application/json">
+  [
+    {"id":1,"name":"Classic Tee","price":499,"img":"https://picsum.photos/id/100/600/400"},
+    {"id":2,"name":"Sneaker Pro","price":3499,"img":"https://picsum.photos/id/101/600/400"},
+    {"id":3,"name":"Denim Jacket","price":2199,"img":"https://picsum.photos/id/102/600/400"},
+    {"id":4,"name":"Backpack","price":1299,"img":"https://picsum.photos/id/103/600/400"},
+    {"id":5,"name":"Sunglasses","price":799,"img":"https://picsum.photos/id/104/600/400"},
+    {"id":6,"name":"Wrist Watch","price":4999,"img":"https://picsum.photos/id/105/600/400"}
+  ]
+  </script>
+
+  <!-- App script - defer so parsing not blocked -->
+  <script src="app.js" defer></script>
+</body>
+</html>
